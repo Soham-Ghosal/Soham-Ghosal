@@ -1,10 +1,8 @@
 <div align="center">
-  <img src="./assets/cyber-header.svg" alt="Soham Ghosal — Computer Science, Full-Stack Systems, Digital Logic" width="100%" />
+  <img src="./assets/cyber-header.svg" alt="Soham Ghosal — CSE, Full-Stack Backends, Digital Logic & Embedded Systems" width="100%" />
 </div>
 
 <br />
-
-### `01 //` System Overview
 
 <table>
   <tr>
@@ -19,187 +17,183 @@
 
 ---
 
-### `02 //` About
+## 👋 Hi, I'm Soham Ghosal
 
-I'm **Soham Ghosal**, an undergraduate studying **Computer Science & Engineering (B.Tech)** at **ITER, Siksha 'O' Anusandhan (SOA) University** in Bhubaneswar, Odisha — originally from **Midnapore, West Bengal**.
+**B.Tech CSE undergrad at ITER, SOA University (Bhubaneswar, Odisha) building across Full-Stack Backends, Digital Logic/FPGAs, and Robotics.**
 
-My work spans across layers of computing: engineering **Python & FastAPI** backend architectures and clean web interfaces on one end, and designing **digital logic circuits, FPGA architectures, and embedded robotics** on the other. Currently, I am focused on strengthening my core foundations across **Physics, Mathematics, and Systems Programming**.
+- 🔭 **Currently working on:** [`voyager-sat-tracker`](https://github.com/Soham-Ghosal/voyager-sat-tracker), [`Image-to-ASCII-Converter`](https://github.com/Soham-Ghosal/Image-to-ASCII-Converter) & **Nutri-Grow**
+- 🌱 **Currently learning:** Physics, Mathematics, DSA, FPGA/VHDL & FastAPI architecture
+- 💬 **Ask me about:** Python, FastAPI, Digital Logic Design, Vivado, or Ancient History
+- 🏆 **Competitive Programming:** [Codeforces (`SohamTOPCoder001`)](https://codeforces.com/profile/SohamTOPCoder001) & [LeetCode (`SohamGhosal23`)](https://leetcode.com/u/SohamGhosal23/)
+- ⚡ **Fun fact:** I build Bandai Gunpla, papercraft robots, and listen to Synthwave while coding
 
-```text
-┌─ CURRENT ENGINEERING FOCUS ────────────────────────────────────────────────────┐
-│  › Backend Systems    :: Designing reliable APIs & services in Python/FastAPI  │
-│  › Digital Hardware   :: RTL design & simulation in VHDL, Verilog, and Vivado  │
-│  › Applied Telemetry  :: Real-time orbital tracking & data-driven web systems  │
-│  › Core Foundations   :: Deepening Physics, Mathematics, and algorithmic rigor │
-└────────────────────────────────────────────────────────────────────────────────┘
+---
+
+## 🛠️ Currently Building & 🎯 Current Focus
+
+```diff
++ Real-time orbital tracking & data-driven web systems
++ Reliable Python/FastAPI backends & clean cyberpunk UIs
++ RTL design & simulation in VHDL, Verilog & AMD Vivado
++ Strengthening Physics, Mathematics & Algorithmic foundations
 ```
 
 ---
 
-### `03 //` Technical Stack
-
-<table>
-  <tr>
-    <td width="25%"><b>Languages</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Python-0d1321?style=flat-square&logo=python&logoColor=60a5fa" alt="Python" />
-      <img src="https://img.shields.io/badge/Java-0d1321?style=flat-square&logo=openjdk&logoColor=e2e8f0" alt="Java" />
-      <img src="https://img.shields.io/badge/C-0d1321?style=flat-square&logo=c&logoColor=60a5fa" alt="C" />
-      <img src="https://img.shields.io/badge/VHDL-111c33?style=flat-square&logo=amd&logoColor=e11d48" alt="VHDL" />
-      <img src="https://img.shields.io/badge/Verilog-111c33?style=flat-square&logo=diagramsdotnet&logoColor=60a5fa" alt="Verilog" />
-      <img src="https://img.shields.io/badge/HTML5-0d1321?style=flat-square&logo=html5&logoColor=e2e8f0" alt="HTML5" />
-      <img src="https://img.shields.io/badge/CSS3-0d1321?style=flat-square&logo=css3&logoColor=60a5fa" alt="CSS3" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>Frameworks &amp; Backend</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/FastAPI-111c33?style=flat-square&logo=fastapi&logoColor=60a5fa" alt="FastAPI" />
-      <img src="https://img.shields.io/badge/Uvicorn-0d1321?style=flat-square&logo=gunicorn&logoColor=e2e8f0" alt="Uvicorn" />
-      <img src="https://img.shields.io/badge/Git-0d1321?style=flat-square&logo=git&logoColor=e11d48" alt="Git" />
-      <img src="https://img.shields.io/badge/GitHub-111c33?style=flat-square&logo=github&logoColor=e2e8f0" alt="GitHub" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>Hardware &amp; Embedded</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Arduino-0d1321?style=flat-square&logo=arduino&logoColor=60a5fa" alt="Arduino" />
-      <img src="https://img.shields.io/badge/ESP32-111c33?style=flat-square&logo=espressif&logoColor=e11d48" alt="ESP32" />
-      <img src="https://img.shields.io/badge/FPGA-111c33?style=flat-square&logo=intel&logoColor=60a5fa" alt="FPGA" />
-      <img src="https://img.shields.io/badge/PCB_Design-0d1321?style=flat-square&logo=kicad&logoColor=e2e8f0" alt="PCB Design" />
-      <img src="https://img.shields.io/badge/AMD_%2F_Xilinx_Vivado-111c33?style=flat-square&logo=amd&logoColor=e11d48" alt="AMD / Xilinx Vivado" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>3D &amp; Creative</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Blender-0d1321?style=flat-square&logo=blender&logoColor=e2e8f0" alt="Blender" />
-      <img src="https://img.shields.io/badge/ASCII_%2F_Terminal_Art-111c33?style=flat-square&logo=gnometerminal&logoColor=60a5fa" alt="ASCII / Terminal Digital Art" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>Environments &amp; Workflow</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Windows_11-0d1321?style=flat-square&logo=windows11&logoColor=60a5fa" alt="Windows 11" />
-      <img src="https://img.shields.io/badge/Ubuntu_Linux-111c33?style=flat-square&logo=ubuntu&logoColor=e11d48" alt="Ubuntu Linux" />
-      <img src="https://img.shields.io/badge/VS_Code-0d1321?style=flat-square&logo=visualstudiocode&logoColor=60a5fa" alt="VS Code" />
-      <img src="https://img.shields.io/badge/Eclipse-0d1321?style=flat-square&logo=eclipseide&logoColor=e2e8f0" alt="Eclipse" />
-      <img src="https://img.shields.io/badge/Antigravity_IDE-111c33?style=flat-square&logo=rocket&logoColor=60a5fa" alt="Antigravity IDE" />
-      <img src="https://img.shields.io/badge/Obsidian-0d1321?style=flat-square&logo=obsidian&logoColor=e2e8f0" alt="Obsidian" />
-    </td>
-  </tr>
-</table>
-
----
-
-### `04 //` Featured Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><code>01</code> · Nutri-Grow <sub>(Team Daemon)</sub></h4>
-      <p>Smart Nutrition &amp; Growth Monitoring platform designed for Anganwadi centers and school children. Served as Team Leader and architected the core <b>FastAPI / Python</b> backend.</p>
-      <p><code>Python</code> · <code>FastAPI</code> · <code>Backend Architecture</code> · <code>Team Lead</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h4><code>02</code> · Voyager Satellite Tracker</h4>
-      <p>Real-time orbital tracking system for the International Space Station powered by <b>Python, FastAPI, SGP4, Astropy</b>, and live <b>CelesTrak</b> TLE data feeds.</p>
-      <p><code>voyager-sat-tracker</code> · <code>FastAPI</code> · <code>SGP4</code> · <code>Astropy</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><code>03</code> · ASCII Image Converter</h4>
-      <p>Web application converting source imagery into high-contrast ASCII art through a clean, responsive cyberpunk terminal dashboard interface.</p>
-      <p><code>Web Application</code> · <code>ASCII Rendering</code> · <code>Dashboard UI</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h4><code>04</code> · VHDL Arithmetic Logic Unit (ALU)</h4>
-      <p>Custom Digital Logic Design ALU implemented in <b>VHDL</b>, synthesized and verified via behavioral simulation waveforms in <b>AMD Vivado</b>.</p>
-      <p><code>VHDL</code> · <code>Digital Logic</code> · <code>RTL Simulation</code> · <code>AMD Vivado</code></p>
-    </td>
-  </tr>
-</table>
-
----
-
-### `05 //` Competitive Programming & Telemetry
-
-<div align="left">
-  <a href="https://codeforces.com/profile/SohamTOPCoder001"><img src="https://img.shields.io/badge/Codeforces-SohamTOPCoder001-132038?style=for-the-badge&logo=codeforces&logoColor=60a5fa&labelColor=090d16" alt="Codeforces: SohamTOPCoder001" /></a>
-  <a href="https://leetcode.com/u/SohamGhosal23/"><img src="https://img.shields.io/badge/LeetCode-SohamGhosal23-132038?style=for-the-badge&logo=leetcode&logoColor=e11d48&labelColor=090d16" alt="LeetCode: SohamGhosal23" /></a>
-</div>
-
-<br />
+## 🐍 Contribution Snake
 
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Soham-Ghosal/Soham-Ghosal/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Soham-Ghosal/Soham-Ghosal/output/github-contribution-grid-snake.svg" />
-    <img alt="Contribution Grid Snake" src="https://raw.githubusercontent.com/Soham-Ghosal/Soham-Ghosal/output/github-contribution-grid-snake-dark.svg" />
+    <img width="100%" alt="GitHub Contribution Grid Snake" src="https://raw.githubusercontent.com/Soham-Ghosal/Soham-Ghosal/output/github-contribution-grid-snake-dark.svg" />
   </picture>
-</div>
-
-<br />
-
-<div align="center">
-  <img height="172" src="https://github-readme-stats.vercel.app/api?username=Soham-Ghosal&show_icons=true&include_all_commits=true&bg_color=080b12&title_color=60a5fa&text_color=e2e8f0&icon_color=e11d48&border_color=1e293b&border_radius=6" alt="Soham Ghosal GitHub Stats" />
-  <img height="172" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Soham-Ghosal&layout=compact&bg_color=080b12&title_color=60a5fa&text_color=e2e8f0&border_color=1e293b&border_radius=6" alt="Top Languages" />
-</div>
-
-<br />
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=Soham-Ghosal&background=080b12&border=1e293b&stroke=1e293b&ring=e11d48&fire=e11d48&currStreakNum=f1f5f9&sideNums=f1f5f9&currStreakLabel=60a5fa&sideLabels=94a3b8&dates=64748b&border_radius=6" alt="GitHub Streak Stats" />
-</div>
-
-<br />
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Soham-Ghosal&bg_color=080b12&color=cbd5e1&line=3b82f6&point=e11d48&area=true&area_color=1e3a8a&border_color=1e293b&custom_title=Commit%20Activity%20%26%20Telemetry" alt="GitHub Activity Graph" width="100%" />
 </div>
 
 ---
 
-### `06 //` Beyond Engineering
+## 💻 Tech Stack
+
+- **🔤 Languages**
+
+  ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=ffd43b)
+  ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+  ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+  ![VHDL](https://img.shields.io/badge/VHDL-ED1C24?style=for-the-badge&logo=amd&logoColor=white)
+  ![Verilog](https://img.shields.io/badge/Verilog-1E293B?style=for-the-badge&logo=diagramsdotnet&logoColor=38BDF8)
+  ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+  ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+  ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+  ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+
+- **⚙️ Backend & Web**
+
+  ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+  ![Uvicorn](https://img.shields.io/badge/Uvicorn-21262D?style=for-the-badge&logo=gunicorn&logoColor=38BDF8)
+  ![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
+  ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+- **🔌 Hardware & Embedded**
+
+  ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+  ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
+  ![FPGA](https://img.shields.io/badge/FPGA-0071C5?style=for-the-badge&logo=intel&logoColor=white)
+  ![PCB Design](https://img.shields.io/badge/PCB_Design-314CB0?style=for-the-badge&logo=kicad&logoColor=white)
+  ![AMD Vivado](https://img.shields.io/badge/AMD_%2F_Xilinx_Vivado-E01F27?style=for-the-badge&logo=amd&logoColor=white)
+
+- **🎨 3D & Creative**
+
+  ![Blender](https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white)
+  ![ASCII Art](https://img.shields.io/badge/ASCII_%2F_Terminal_Art-161B22?style=for-the-badge&logo=gnometerminal&logoColor=39D353)
+
+- **🖥️ OS & Tools**
+
+  ![Windows 11](https://img.shields.io/badge/Windows_11-0078D6?style=for-the-badge&logo=windows11&logoColor=white)
+  ![Ubuntu Linux](https://img.shields.io/badge/Ubuntu_Linux-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+  ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+  ![Eclipse](https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipseide&logoColor=white)
+  ![Antigravity IDE](https://img.shields.io/badge/Antigravity_IDE-0F172A?style=for-the-badge&logo=rocket&logoColor=38BDF8)
+  ![Obsidian](https://img.shields.io/badge/Obsidian-7C3AED?style=for-the-badge&logo=obsidian&logoColor=white)
+
+---
+
+## 🚀 Featured Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <b>› History &amp; Civilizations</b><br />
-      Deep interest in Ancient History and World History — how engineering, strategy, and ideas shaped civilizations.
+      <b>🥗 Nutri-Grow (Team Daemon)</b><br />
+      Smart nutrition &amp; growth monitoring FastAPI backend built as Team Leader.
     </td>
     <td width="50%" valign="top">
-      <b>› Scale Modeling &amp; Collectibles</b><br />
-      Bandai Gunpla kits, intricate papercraft (robots, Gundams, cars), scale diecast cars &amp; motorcycles, and anime/Marvel collectibles.
+      <b>🛰️ <a href="https://github.com/Soham-Ghosal/voyager-sat-tracker">Voyager Satellite Tracker</a></b><br />
+      Real-time ISS orbital tracker using Python, FastAPI, SGP4, Astropy &amp; CelesTrak.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <b>› Art, Guitar &amp; Synthwave</b><br />
-      Sketching, painting, playing guitar, and listening to Synthwave / Retrowave (<i>Kavinsky</i>, <i>The Midnight</i>).
+      <b>🖥️ <a href="https://github.com/Soham-Ghosal/Image-to-ASCII-Converter">ASCII Image Converter</a></b><br />
+      Web app converting images into high-contrast ASCII art with a cyberpunk UI.
     </td>
     <td width="50%" valign="top">
-      <b>› Worlds &amp; Fiction</b><br />
-      <i>Red Dead Redemption 2</i>, <i>Batman: Arkham Knight</i>, <i>Blade Runner 2049</i>, and Satyajit Ray's <i>Professor Shonku</i> stories.
+      <b>⚡ VHDL Arithmetic Logic Unit (ALU)</b><br />
+      Custom Digital Logic Design ALU synthesized &amp; simulated in AMD Vivado.
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <b>🌌 <a href="https://github.com/Soham-Ghosal/Monoverse-Wallpapers">Monoverse Wallpapers</a></b><br />
+      Minimalist dark wallpaper gallery web app built with TypeScript.
     </td>
   </tr>
 </table>
 
 ---
 
-### `07 //` Connect
+## 🎮 Interests & Beyond the Code
+
+- 🏛️ **History Buff:** Deep interest in Ancient History & World History
+- 🤖 **Maker & Collector:** Bandai Gunpla kits, intricate papercraft (robots, Gundams, cars), scale diecast cars/bikes & anime/Marvel figures
+- 🎸 **Creative & Audio:** Sketching, painting, playing guitar & Synthwave/Retrowave (*Kavinsky*, *The Midnight*)
+- 🎮 **Gaming & Sci-Fi:** *Red Dead Redemption 2*, *Batman: Arkham Knight*, *Blade Runner 2049* & Satyajit Ray's *Professor Shonku*
+
+---
+
+## 📊 GitHub Stats & Activity
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/soham-ghosal-1b86a5334"><img src="https://img.shields.io/badge/LinkedIn-Soham_Ghosal-132038?style=for-the-badge&logo=linkedin&logoColor=60a5fa&labelColor=090d16" alt="LinkedIn" /></a>
-  <a href="mailto:ghosalm816@gmail.com"><img src="https://img.shields.io/badge/Email-ghosalm816%40gmail.com-132038?style=for-the-badge&logo=gmail&logoColor=e11d48&labelColor=090d16" alt="Email" /></a>
-  <a href="https://youtube.com/@evertopgamerz?si=KrEP2SRJiG0hKAUv"><img src="https://img.shields.io/badge/YouTube-%40evertopgamerz-132038?style=for-the-badge&logo=youtube&logoColor=e11d48&labelColor=090d16" alt="YouTube" /></a>
-  <a href="https://www.instagram.com/soham_23906?hvrq=aWhhOTE0Mm9pbjJs"><img src="https://img.shields.io/badge/Instagram-%40soham__23906-132038?style=for-the-badge&logo=instagram&logoColor=e2e8f0&labelColor=090d16" alt="Instagram" /></a>
-  <a href="https://www.facebook.com/share/1CsgBbUTVr/"><img src="https://img.shields.io/badge/Facebook-Soham_Ghosal-132038?style=for-the-badge&logo=facebook&logoColor=60a5fa&labelColor=090d16" alt="Facebook" /></a>
+  <img height="175" src="https://github-readme-stats-salesp07.vercel.app/api?username=Soham-Ghosal&show_icons=true&include_all_commits=true&theme=github_dark&hide_border=false&border_radius=6" alt="Soham Ghosal GitHub Stats" />
+  <img height="175" src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=Soham-Ghosal&layout=compact&theme=github_dark&hide_border=false&border_radius=6" alt="Top Languages" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Soham-Ghosal&label=PROFILE%20VIEWS&color=1e3a8a&labelColor=090d16&style=flat-square" alt="Profile Views" />
+  <img height="175" src="https://streak-stats.demolab.com/?user=Soham-Ghosal&theme=dark&hide_border=false&border_radius=6" alt="GitHub Streak Stats" />
+</div>
+
+<br />
+
+<div align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Soham-Ghosal&bg_color=0d1117&color=c9d1d9&line=39d353&point=58a6ff&area=true&hide_border=false" alt="GitHub Activity Graph" />
+</div>
+
+---
+
+## 💡 Random Dev Quote & ⚡ Developer Mindset
+
+<div align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Random Dev Quote" />
+</div>
+
+<br />
+
+> *"Code. Simulate. Build. Repeat."*
+
+```yaml
+Name: Soham Ghosal
+Role: CSE Undergrad • Full-Stack & Digital Hardware Builder
+Focus: FastAPI • VHDL / FPGA • Embedded Robotics • Web Systems
+Location: Bhubaneswar, Odisha (Originally from Midnapore, WB)
+Learning: Physics • Mathematics • DSA • Systems Architecture
+```
+
+---
+
+## 🌐 Connect
+
+<div align="center">
+  <a href="https://www.linkedin.com/in/soham-ghosal-1b86a5334"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:ghosalm816@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+  <a href="https://youtube.com/@evertopgamerz?si=KrEP2SRJiG0hKAUv"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+  <a href="https://www.instagram.com/soham_23906?hvrq=aWhhOTE0Mm9pbjJs"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://www.facebook.com/share/1CsgBbUTVr/"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
+  <a href="https://codeforces.com/profile/SohamTOPCoder001"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" /></a>
+  <a href="https://leetcode.com/u/SohamGhosal23/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+</div>
+
+<br />
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=Soham-Ghosal&label=PROFILE%20VIEWS&color=2ea043&style=for-the-badge" alt="Profile Views" />
 </div>
