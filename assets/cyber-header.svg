@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="176" viewBox="0 0 900 176" role="img" aria-label="Soham Ghosal — Computer Science, Full-Stack Systems, Digital Logic">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070a10" />
+      <stop offset="50%" stop-color="#0c1424" />
+      <stop offset="100%" stop-color="#070a10" />
+    </linearGradient>
+    <linearGradient id="hairline" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1e3a5f" stop-opacity="0" />
+      <stop offset="25%" stop-color="#be123c" stop-opacity="0.85" />
+      <stop offset="75%" stop-color="#2563eb" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#1e3a5f" stop-opacity="0" />
+    </linearGradient>
+    <radialGradient id="subtleBlue" cx="78%" cy="45%" r="45%">
+      <stop offset="0%" stop-color="#1d4ed8" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#1d4ed8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="subtleCrimson" cx="22%" cy="55%" r="38%">
+      <stop offset="0%" stop-color="#be123c" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#be123c" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="archGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e3a5f" stroke-width="0.6" stroke-opacity="0.18" />
+    </pattern>
+  </defs>
+
+  <style>
+    .mono-meta {
+      font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace;
+      font-size: 10.5px;
+      letter-spacing: 1.8px;
+      fill: #64748b;
+    }
+    .mono-accent {
+      font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace;
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: 1.8px;
+      fill: #94a3b8;
+    }
+    .title {
+      font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace;
+      font-size: 34px;
+      font-weight: 700;
+      letter-spacing: 7px;
+      fill: #f1f5f9;
+    }
+    .subtitle {
+      font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace;
+      font-size: 11.5px;
+      letter-spacing: 2.4px;
+      fill: #93c5fd;
+    }
+  </style>
+
+  <!-- Base Surface -->
+  <rect x="0.5" y="0.5" width="899" height="175" rx="6" fill="url(#bgGrad)" stroke="#1e293b" stroke-width="1" />
+  <rect x="1" y="1" width="898" height="174" rx="6" fill="url(#archGrid)" />
+  <rect x="1" y="1" width="898" height="174" rx="6" fill="url(#subtleCrimson)" />
+  <rect x="1" y="1" width="898" height="174" rx="6" fill="url(#subtleBlue)" />
+
+  <!-- Subtle Orbital Trajectory -->
+  <ellipse cx="775" cy="90" rx="170" ry="44" transform="rotate(-12 775 90)" fill="none" stroke="#1e3a8a" stroke-width="1" stroke-opacity="0.35" stroke-dasharray="3 6" />
+  <ellipse cx="775" cy="90" rx="115" ry="26" transform="rotate(-12 775 90)" fill="none" stroke="#be123c" stroke-width="0.8" stroke-opacity="0.28" />
+  <circle cx="842" cy="54" r="2.2" fill="#e11d48" opacity="0.85" />
+
+  <!-- Minimal Starfield -->
+  <circle cx="88" cy="48" r="1" fill="#cbd5e1" opacity="0.45" />
+  <circle cx="164" cy="136" r="1" fill="#60a5fa" opacity="0.45" />
+  <circle cx="690" cy="36" r="1" fill="#cbd5e1" opacity="0.4" />
+  <circle cx="736" cy="144" r="1.1" fill="#e11d48" opacity="0.5" />
+  <circle cx="830" cy="132" r="0.9" fill="#cbd5e1" opacity="0.45" />
+
+  <!-- Precision Corner Brackets -->
+  <path d="M 18 32 L 18 18 L 34 18" fill="none" stroke="#1e3a8a" stroke-width="1.5" />
+  <path d="M 882 32 L 882 18 L 866 18" fill="none" stroke="#1e3a8a" stroke-width="1.5" />
+  <path d="M 18 144 L 18 158 L 34 158" fill="none" stroke="#1e3a8a" stroke-width="1.5" />
+  <path d="M 882 144 L 882 158 L 866 158" fill="none" stroke="#1e3a8a" stroke-width="1.5" />
+  <rect x="18" y="18" width="4" height="1.5" fill="#e11d48" />
+  <rect x="878" y="156.5" width="4" height="1.5" fill="#e11d48" />
+
+  <!-- Top Telemetry Metadata -->
+  <circle cx="40" cy="36" r="2.5" fill="#e11d48" />
+  <text x="50" y="40" class="mono-accent">SOHAM-GHOSAL</text>
+  <text x="158" y="40" class="mono-meta">//  B.TECH CSE · ITER, SOA UNIVERSITY</text>
+  <text x="858" y="40" text-anchor="end" class="mono-meta">BHUBANESWAR, IN</text>
+
+  <!-- Primary Name -->
+  <text x="450" y="99" text-anchor="middle" class="title">SOHAM GHOSAL</text>
+
+  <!-- Refined Accent Hairline -->
+  <rect x="160" y="114" width="580" height="1.2" fill="url(#hairline)" />
+
+  <!-- Subtitle -->
+  <text x="450" y="138" text-anchor="middle" class="subtitle">FULL-STACK BACKENDS  ·  DIGITAL LOGIC &amp; FPGA  ·  EMBEDDED SYSTEMS</text>
+</svg>
